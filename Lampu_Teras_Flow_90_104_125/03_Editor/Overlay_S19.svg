@@ -1,0 +1,17 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<g fill="#F7CA84">
+<path d="M156 205 H451 M500 205 H795" stroke="#F7CA84" stroke-width="2" opacity=".68"/>
+<path d="M476 182 L480 201 L498 205 L480 209 L476 228 L472 209 L454 205 L472 201 Z"/>
+<text x="158" y="292" font-family="DM Sans" font-size="27" letter-spacing="7" font-weight="bold">KABUPATEN PINRANG</text>
+</g>
+<g fill="#FFF7E8" font-family="Lora" font-size="95">
+<text x="153" y="440">Selamat Natal</text>
+<text x="153" y="669">Selamat Tahun Baru</text>
+</g>
+<g font-family="DM Sans" font-weight="bold" font-size="31" fill="#F5C983" letter-spacing="6">
+<text x="160" y="510">25 DESEMBER 2026</text>
+<text x="160" y="738">1 JANUARI 2027</text>
+</g>
+<path d="M158 820 H865" stroke="#F7CA84" stroke-width="2" opacity=".55"/>
+<text x="158" y="895" font-family="Lora" font-size="39" font-style="italic" fill="#FBF6ED">Pinrang saling jaga.</text>
+</svg>

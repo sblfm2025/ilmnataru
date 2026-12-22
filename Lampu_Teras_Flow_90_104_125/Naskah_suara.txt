@@ -1,0 +1,65 @@
+00:00–00:04   S01   Telepon dari mobil
+Anak • “Nek, lampu terasnya sudah menyala?”
+
+00:04–00:08   S02   Lampu teras
+Nenek • “Sudah. Nenek tunggu, ya.”
+
+00:08–00:12   S03   Patung Lasinrang
+Tanpa dialog.
+
+00:12–00:17   S04   Singgah di Masjid Raya
+Penyiar SBL • “Sobat Bumi Lasinrang, kalau lelah, berhentilah untuk beristirahat.”
+
+00:17–00:21   S05   Sabuk pengaman
+Tanpa dialog.
+
+00:21–00:26   S06   Memberi jalan
+Tanpa dialog.
+
+00:26–00:31   S07   Berbagi payung
+Tetangga • “Silakan, Bu.”
+
+00:31–00:35   S08   Gelas kertas
+Tanpa dialog.
+
+00:35–00:39   S08A   Taman Marannu • dua sisi
+Tanpa dialog.
+
+00:39–00:43   S08B   Air mancur dan tugu
+Tanpa dialog.
+
+00:43–00:48   S09   Sambutan Nenek
+Anak • “Selamat Natal, Nek!”   Nenek • “Selamat Natal, Nak.”
+
+00:48–00:53   S10   Dua karasa
+Nenek • “Kok, cuma satu?”
+
+00:53–00:58   S11   Satu untuk Bapak
+Anak • “Yang ini jangan dimakan dulu.”
+
+00:58–01:03   S12   Pertanyaan Nenek
+Nenek • “Masih tunggu siapa?”
+
+01:03–01:08   S13   Bapak masih jaga
+Anak • “Bapak, Nek. Bapak masih jaga.”
+
+01:08–01:13   S14   Petugas yang tadi
+Tanpa dialog.
+
+01:13–01:18   S15   Pergantian tugas
+Rekan • “Pulangmi. Saya lanjut.”
+
+01:18–01:23   S16   Pagar terbuka
+Anak • “Pak!”
+
+01:23–01:28   S17   Untuk Bapak
+Anak • “Ini buat Bapak.”   Bapak • “Terima kasih, Nak.”
+
+01:28–01:32   S18   Empat orang di meja
+Penyiar SBL • “Hormati ibadah. Tertib di jalan. Rayakan dengan aman.”
+
+01:32–01:38   S18A   Salam pimpinan bersama keluarga
+Penyiar SBL • “Terima kasih untuk setiap warga yang saling menjaga.”
+
+01:38–01:44   S19   Salam dari Pinrang
+Penyiar SBL • “Selamat Natal bagi yang merayakan. Selamat Tahun Baru dua ribu dua puluh tujuh.”

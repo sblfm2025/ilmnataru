@@ -1,0 +1,25 @@
+Versi 125 detik • 28 segmen
+Sesudah S03 tambahkan I01, SBL01 dan I03. Sesudah S06 tambahkan I04, I05 dan I02. Durasi dan naskah ada di Timeline_125.csv. SBL02 adalah alternatif desain untuk menggantikan SBL01 dengan durasi sama. Jangan gunakan kedua fasad sebagai sambungan gerak. Potong langsung dari satu kawasan ke kawasan lain. Urutan editorial tidak menyatakan rute perjalanan. Untuk versi 104 atau 90 detik ikuti tabel terpisah.
+
+Gambar udara di sini adalah visualisasi AI yang merujuk citra dari pengguna. Lambang, fasad, jendela, posisi atap dan ukuran relatif bisa berbeda. Jangan gunakan untuk pengukuran, bukti bangunan terkini atau inventaris aset. Untuk penandaan lokasi periksa ulang dengan peta dan dokumentasi lapangan. Tanpa plang tambahan. Jaga tiap bidang atap tetap kaku. Gunakan durasi terdekat yang tersedia di Flow, lalu ambil bagian terstabil.
+
+I01   Masjid Agung Al-Munawwir
+Masjid di kanan lapangan berpola silang, pelataran dan kolam tetap terpisah. Pertahankan atap bertingkat.
+
+SBL01   Radio SBL • lingkungan
+Pakai sudut ini untuk versi panjang. Antena pemancar, pagar hijau-putih dan motif bunga menjaga identitas lokasi. Suara radio boleh mulai di detik terakhir.
+
+I03   Masjid Besar Raya Pinrang
+Deretan pertokoan rapat dan jalan di kanan bangunan membedakannya dari kompleks Al-Munawwir. Sambung ke bangku S04.
+
+I04   GPdI Bukit Hermon
+Jaga aliran air di kanan layar. Utamakan atap dan vegetasi. Tidak ada sumber tampak depan pada peta ini.
+
+I05   Stasi Santo Yosep
+Atap gedung futsal di kiri, jalan melintang dan vegetasi di sisi kanan. Hindari mengarang fasad atau menara.
+
+I02   Gereja Toraja Jemaat Pinrang
+Arah jalan, tepi saluran dan deretan atap lengkung menjadi patokan. Potong ke pagar dan payung S07 tanpa terbang turun.
+
+SBL02   Radio SBL • opsi desain biru
+Pengganti SBL01. Cek papan nama, angka frekuensi dan logo. Pisahkan dari versi lingkungan karena detail fasad berbeda.

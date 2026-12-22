@@ -1,0 +1,15 @@
+LAMPU TERAS   /   PINRANG 2026–2027
+Urutan utama 104 detik. Ada 21 gambar awal untuk Flow dan 1 potret S18A yang dipasang di editor. Untuk versi awal 90 detik keluarkan S08A, S08B dan S18A. Durasi di Timeline.csv adalah target penyuntingan.
+
+1. Buka Flow di web, pilih Video lalu Frames dan rasio lanskap 16:9. Periksa model dan biaya aktif. Muat SATU gambar folder 01_Frame pada Add start frame. Biarkan bingkai akhir kosong.
+2. Salin isi TXT bernomor sama dari 02_Prompt. Buat satu adegan per generasi. Bila model hanya menawarkan 4, 6 atau 8 detik, pilih 6 untuk target 5 detik lalu rapikan ujungnya di editor. Durasi lain mengikuti pilihan yang tersedia. Gunakan satu pergerakan kamera kecil.
+3. Prompt utama menghasilkan suasana tanpa percakapan yang terdengar. Pakai Naskah_suara untuk rekaman dan sinkronisasi terpisah. Untuk dialog langsung gunakan salah satu prompt pengganti di Dialog_opsional jika model mendukung. Jangan memakai dua versi sekaligus. Samakan karakter suara melalui rekaman terpisah bila perlu. Fitur dan pembatasan unggahan termasuk gambar anak dapat berbeda antarmodel. Gunakan gambar diam di editor bila klip tertentu tidak tersedia.
+4. S18A menggunakan foto asli kedua pejabat dan pendamping dari visual terdahulu dengan busana hasil olahan AI. Gunakan gambar diam dan periksa wajah pendamping sebelum tayang. VO oleh penyiar. S19 memakai gambar awal tanpa teks. Pasang Overlay_S19.png pada jalur video di atas latar Full HD. Kartu_S19.png adalah pilihan siap pakai bila tidak membuat klip latar. Logo resmi ditambahkan terpisah setelah persetujuan.
+5. Semua gambar awal dibuat dengan AI. Foto, lokasi serta tokoh direkonstruksi untuk cerita fiksi. Gunakan dokumen lokasi dan pemeran sebagai pembanding. Salin teks dari setiap berkas TXT atau dari Galeri.html setelah ZIP diekstrak. Gambar awal disimpan pada resolusi keluaran asli. Hasil gerakan dan suara belum diuji dalam akun Flow.
+
+Panduan resmi
+https://support.google.com/flow/answer/16353334
+https://support.google.com/flow/answer/16352836
+
+VERSI TAMBAHAN
+Buka Galeri.html setelah mengekstrak seluruh isi arsip. Gunakan pemilih versi untuk berpindah dari 104 detik ke 125 detik atau 90 detik. Di versi panjang enam sisipan menggunakan PNG dan TXT dalam 04_Lokasi. Pilihan kedua fasad SBL ada di folder sama. Berkas SRT pada 03_Editor adalah panduan waktu. Sesuaikan dengan suara sesudah rekaman. TXT Naskah_suara mengikuti versi 104 detik.

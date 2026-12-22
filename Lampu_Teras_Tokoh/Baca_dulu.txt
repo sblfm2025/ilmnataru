@@ -1,0 +1,11 @@
+ACUAN WAJAH DAN PROPERTI
+RefAnak, RefIbu, RefNenek dan RefBapak adalah tokoh fiksi yang dibuat dengan AI. Pakai untuk pembanding saat merender ulang. S09v2 merupakan pilihan sudut lebih lebar. Indeks arsip lama berisi sumber paket awal, termasuk berkas yang tidak disalin lagi.
+
+FOTO DAN POTRET PIMPINAN
+Gunakan S18A_Potret_AI.png untuk kartu diam Full HD. Nama file dipertahankan agar sesuai dengan galeri dan linimasa. Dua foto PDU dari pengguna dipasang utuh sebagai lapisan untuk mempertahankan wajah dan tanda pengenal, dengan bagian bawah dipangkas sesuai bingkai. Sumber kedua pejabat ada di subfolder Unggahan. Potret pendamping mengacu pada versi sebelumnya yang direkonstruksi dari video. Busana hijau zamrud dan motif emas merupakan interpretasi AI. Periksa kembali wajah kedua pendamping dengan dokumentasi protokol sebelum tayang. Gunakan suara penyiar secara terpisah.
+
+S18A.svg berisi tiga lapisan gambar tertanam. Buka di Inkscape untuk menyesuaikan tata letak. Dokumentasi lama disimpan sebagai pembanding.
+
+Galeri sumber resmi
+https://sbl.pinrangkab.go.id/hut66/download-foto.html
+Konteks publikasi galeri adalah HUT daerah. Pastikan persetujuan untuk pemakaian pada materi Nataru dan izin sumber eksternal sebelum penggunaan. Logo diambil dari situs terkait. Gunakan berkas master yang disetujui untuk tayangan akhir.

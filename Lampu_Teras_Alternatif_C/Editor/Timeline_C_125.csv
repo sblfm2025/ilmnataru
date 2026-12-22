@@ -1,0 +1,32 @@
+﻿Urutan;Kode;Nama adegan;Masuk 25 fps;Keluar 25 fps;Durasi (frame);Gambar dalam paket Flow;Dialog yang mulai pada segmen ini;Catatan edit
+1;first;Telepon dari mobil;00:00:00:00;00:00:05:00;125;01_Frame/S01.png;Nek… / Lampu terasnya sudah menyala?;Mulai dengan layar gelap. Suara anak masuk lebih dahulu. Wajah muncul menjelang pertanyaan.
+2;lamp;Lampu teras;00:00:05:00;00:00:08:00;75;01_Frame/S02.png;Sudah, Nak.;Sakelar berbunyi di 00:05,6. Bohlam menyala sekali, diikuti jawaban Nenek.
+3;return;Kembali ke wajah anak;00:00:08:00;00:00:11:00;75;01_Frame/S01.png;Jangan dimatikan dulu, ya…;Bingkai lebih dekat. Tahan tatapan anak setelah ia meminta lampu tetap menyala.
+4;watch;Detail jam tangan;00:00:11:00;00:00:14:00;75;01_Frame/S06.png;;Detail tangan dan jam kiri. Wajah dan identitas Bapak masih dirahasiakan. Piano mulai terdengar.
+5;monument;Patung Lasinrang;00:00:14:00;00:00:18:00;100;01_Frame/S03.png;Di Pinrang, ada banyak cara untuk saling menjaga.;Arah telunjuk patung meneruskan garis tangan relawan. Masuk ke narasi Pinrang.
+6;I01;Masjid Agung Al-Munawwir;00:00:18:00;00:00:20:00;50;04_Lokasi/I01.png;Sobat Bumi Lasinrang,;
+7;SBL01;Radio SBL • lingkungan;00:00:20:00;00:00:22:00;50;04_Lokasi/SBL01.png;kalau mulai lelah, menepilah di tempat yang aman.;
+8;I03;Masjid Besar Raya Pinrang;00:00:22:00;00:00:24:00;50;04_Lokasi/I03.png;;
+9;S04;Singgah di Masjid Raya;00:00:24:00;00:00:28:00;100;01_Frame/S04.png;Istirahat dulu, ya.;
+10;S05;Sabuk pengaman;00:00:28:00;00:00:32:00;100;01_Frame/S05.png;;
+11;S06;Memberi jalan;00:00:32:00;00:00:37:00;125;01_Frame/S06.png;Kadang, kita cukup berhenti sebentar…;
+12;I04;GPdI Bukit Hermon;00:00:37:00;00:00:40:00;75;04_Lokasi/I04.png;supaya orang lain bisa lewat.;
+13;I05;Stasi Santo Yosep;00:00:40:00;00:00:43:00;75;04_Lokasi/I05.png;Di sekitar rumah ibadah, mari kita jaga ketenangan.;
+14;I02;Gereja Toraja Jemaat Pinrang;00:00:43:00;00:00:47:00;100;04_Lokasi/I02.png;;
+15;S07;Berbagi payung;00:00:47:00;00:00:52:00;125;01_Frame/S07.png;Silakan, Bu.;
+16;S08;Gelas kertas;00:00:52:00;00:00:56:00;100;01_Frame/S08.png;Jaga kebersihan di mana pun kita singgah.;
+17;S08A;Taman Marannu • dua sisi;00:00:56:00;00:01:00:00;100;01_Frame/S08A.png;Lampu-lampu kota mulai menyala.;
+18;S08B;Air mancur dan tugu;00:01:00:00;00:01:04:00;100;01_Frame/S08B.png;Satu di antaranya, lampu teras Nenek.;
+19;S09;Sambutan Nenek;00:01:04:00;00:01:09:00;125;01_Frame/S09.png;Selamat Natal, Nek! / Selamat Natal, Nak.;
+20;two;Dua karasa;00:01:09:00;00:01:10:11;36;01_Frame/S10.png;;Dua potong karasa sebelum pertanyaan.
+21;one;Satu karasa tersisa;00:01:10:11;00:01:14:00;89;01_Frame/S11.png;Kok, cuma satu?;Potong ke detail satu karasa sesaat sebelum pertanyaan Nenek.
+22;S11;Satu untuk Bapak;00:01:14:00;00:01:19:00;125;01_Frame/S11.png;Yang ini jangan dimakan dulu.;
+23;S12;Pertanyaan Nenek;00:01:19:00;00:01:24:00;125;01_Frame/S12.png;Masih tunggu siapa?;
+24;S13;Bapak masih jaga;00:01:24:00;00:01:29:00;125;01_Frame/S13.png;Bapak, Nek. Bapak masih jaga.;
+25;S14;Petugas yang tadi;00:01:29:00;00:01:34:00;125;01_Frame/S14.png;Tadi, tangan itulah yang memberi kita jalan.;
+26;S15;Pergantian tugas;00:01:34:00;00:01:39:00;125;01_Frame/S15.png;Pulangmi. Saya lanjut.;
+27;S16;Pagar terbuka;00:01:39:00;00:01:44:00;125;01_Frame/S16.png;Pak!;
+28;S17;Untuk Bapak;00:01:44:00;00:01:49:00;125;01_Frame/S17.png;Ini buat Bapak. / Terima kasih, Nak. / Hormati ibadah. Tertib di jalan. Rayakan dengan aman.;
+29;S18;Empat orang di meja;00:01:49:00;00:01:53:00;100;01_Frame/S18.png;;
+30;S18A;Salam pimpinan bersama keluarga;00:01:53:00;00:01:59:00;150;03_Editor/S18A_Potret_AI.png;Terima kasih, Pinrang, sudah saling menjaga. / Selamat Natal bagi yang merayakan.;
+31;S19;Salam dari Pinrang;00:01:59:00;00:02:05:00;150;03_Editor/Kartu_S19.png;Selamat Tahun Baru 2027.;
